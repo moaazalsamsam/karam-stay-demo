@@ -1,0 +1,1672 @@
+[
+  {
+    "id": "malki-01",
+    "area": "malki",
+    "name": {
+      "ar": "شقة النور",
+      "en": "The Sunlit Residence"
+    },
+    "price": 150,
+    "size": 165,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "terrace"
+    ],
+    "description": {
+      "ar": "ضوء الصباح يملأ غرفة الجلوس الواسعة. تجتمع العائلة حول مائدة خشبية، وتمتد الشرفة على جانب هادئ من الحي.",
+      "en": "Morning light fills a generous living room. Gather at the wooden dining table or linger on the balcony overlooking a quiet corner of Malki."
+    },
+    "lng": 36.276473,
+    "lat": 33.520004,
+    "residentialWay": 564812163,
+    "radius": 170
+  },
+  {
+    "id": "old-01",
+    "area": "old",
+    "name": {
+      "ar": "دار النارنج",
+      "en": "Bitter Orange House"
+    },
+    "price": 135,
+    "size": 185,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "house",
+    "images": [
+      "courtyard",
+      "salon",
+      "bedroom",
+      "kitchen",
+      "hinge",
+      "water"
+    ],
+    "description": {
+      "ar": "بيت دمشقي مجدّد في باب توما، تتوزع غرفه حول بحرة حجرية تظلّلها أشجار النارنج.",
+      "en": "A restored Bab Touma home with rooms arranged around a stone fountain in the shade of citrus trees."
+    },
+    "lng": 36.316593,
+    "lat": 33.511037,
+    "residentialWay": 29549636,
+    "radius": 170
+  },
+  {
+    "id": "yaafour-01",
+    "area": "yaafour",
+    "name": {
+      "ar": "فيلا الزيتون",
+      "en": "Olive Grove Villa"
+    },
+    "price": 280,
+    "size": 315,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "guests": 8,
+    "type": "villa",
+    "images": [
+      "villa",
+      "lounge",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "حديقة خاصة تحيط بالمسبح، وصالة تطل على الخضرة. مساحة للعائلة على مقربة من المدينة.",
+      "en": "A private garden surrounds the pool, with a lounge overlooking the trees. Room for the whole family just outside the city."
+    },
+    "lng": 36.095407,
+    "lat": 33.507881,
+    "residentialWay": 621470664,
+    "radius": 170
+  },
+  {
+    "id": "abu-01",
+    "area": "abu",
+    "name": {
+      "ar": "شرفة الياسمين",
+      "en": "Jasmine Terrace"
+    },
+    "price": 170,
+    "size": 155,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "living",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "شرفة للقراءة والقهوة، وغرف نوم هادئة تفصلها عن الصالة ردهة قصيرة.",
+      "en": "A terrace for reading over coffee and quiet bedrooms tucked just off a short hallway."
+    },
+    "lng": 36.285878,
+    "lat": 33.515152,
+    "residentialWay": 564835321,
+    "radius": 170
+  },
+  {
+    "id": "shaalan-01",
+    "area": "shaalan",
+    "name": {
+      "ar": "جناح الجوز",
+      "en": "The Walnut Suite"
+    },
+    "price": 115,
+    "size": 85,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "studio",
+      "lounge",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "جناح هادئ لشخصين بقرب المقاهي. في غرفة النوم ركن مضاء للقراءة.",
+      "en": "A quiet suite for two near the cafés, with a bright reading corner in the bedroom."
+    },
+    "lng": 36.289453,
+    "lat": 33.51852,
+    "residentialWay": 219102857,
+    "radius": 170
+  },
+  {
+    "id": "mezzeh-01",
+    "area": "mezzeh",
+    "name": {
+      "ar": "بيت السنديان",
+      "en": "Oak Apartment"
+    },
+    "price": 110,
+    "size": 118,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شقة عائلية بمطبخ مجهّز وصالة مفتوحة تتّسع لأمسيات هادئة.",
+      "en": "A family apartment with a fully equipped kitchen and an open living space for quiet evenings."
+    },
+    "lng": 36.244842,
+    "lat": 33.504109,
+    "residentialWay": 199423142,
+    "radius": 170
+  },
+  {
+    "id": "villas-01",
+    "area": "villas",
+    "name": {
+      "ar": "فيلا الحديقة",
+      "en": "Garden Villa"
+    },
+    "price": 185,
+    "size": 210,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "guests": 6,
+    "type": "villa",
+    "images": [
+      "garden",
+      "living",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "منزل مستقل تحيط به الأشجار، مع مسبح خاص وغرفة جلوس واسعة.",
+      "en": "A detached home framed by trees with a private pool and a spacious family room."
+    },
+    "lng": 36.241082,
+    "lat": 33.496977,
+    "residentialWay": 152706611,
+    "radius": 170
+  },
+  {
+    "id": "kafr-01",
+    "area": "kafr",
+    "name": {
+      "ar": "شقة الصباح",
+      "en": "Morning Light Apartment"
+    },
+    "price": 115,
+    "size": 125,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 5,
+    "type": "apt",
+    "images": [
+      "kitchen",
+      "lounge",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "مطبخ مفتوح لتناول فطور طويل، وغرفتان مناسبتان للعائلات الصغيرة.",
+      "en": "An open kitchen for slow breakfasts and two bedrooms suited to a small family."
+    },
+    "lng": 36.273867,
+    "lat": 33.496067,
+    "residentialWay": 1576190303,
+    "radius": 167
+  },
+  {
+    "id": "dummar-01",
+    "area": "dummar",
+    "name": {
+      "ar": "إطلالة دمر",
+      "en": "Dummar Heights"
+    },
+    "price": 105,
+    "size": 125,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "bedroom",
+      "living"
+    ],
+    "description": {
+      "ar": "إقامة مشمسة تطل على الحي، مع شرفة تتسع لوجبة مسائية في الهواء الطلق.",
+      "en": "Sunny rooms above the neighbourhood, with a terrace for dining outdoors."
+    },
+    "lng": 36.235902,
+    "lat": 33.529339,
+    "residentialWay": 1082160532,
+    "radius": 170
+  },
+  {
+    "id": "sahnaya-01",
+    "area": "sahnaya",
+    "name": {
+      "ar": "منزل الورد",
+      "en": "Rose House"
+    },
+    "price": 95,
+    "size": 135,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "منزل هادئ بعيد عن صخب المدينة. تفتح غرفة الجلوس على ركن مريح لتناول الطعام.",
+      "en": "A calm retreat from the city with a comfortable dining nook just off the living room."
+    },
+    "lng": 36.226,
+    "lat": 33.422556,
+    "residentialWay": 316224504,
+    "radius": 170
+  },
+  {
+    "id": "jdeidet-01",
+    "area": "jdeidet",
+    "name": {
+      "ar": "شقة التين",
+      "en": "Fig Tree Apartment"
+    },
+    "price": 70,
+    "size": 94,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 3,
+    "type": "apt",
+    "images": [
+      "studio",
+      "kitchen",
+      "living"
+    ],
+    "description": {
+      "ar": "مساحة صغيرة وعملية، فيها سرير مزدوج وأريكة للنوم ومطبخ كامل.",
+      "en": "A compact home with a double bed, a sofa bed and a full kitchen."
+    },
+    "lng": 36.163009,
+    "lat": 33.438487,
+    "residentialWay": 316358337,
+    "radius": 170
+  },
+  {
+    "id": "malki-02",
+    "area": "malki",
+    "name": {
+      "ar": "شقة الغروب",
+      "en": "West Light Apartment"
+    },
+    "price": 140,
+    "size": 110,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "bedroom",
+      "terrace"
+    ],
+    "description": {
+      "ar": "شقة بغرفتين وأثاث من الخشب الطبيعي، تصلها شمس العصر.",
+      "en": "A two-bedroom apartment with natural wood furniture and warm afternoon sun."
+    },
+    "lng": 36.274728,
+    "lat": 33.520327,
+    "residentialWay": 564783539,
+    "radius": 170
+  },
+  {
+    "id": "abu-02",
+    "area": "abu",
+    "name": {
+      "ar": "منزل الدالية",
+      "en": "The Vine Apartment"
+    },
+    "price": 150,
+    "size": 125,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "living",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "نوافذ واسعة وإنارة دافئة وأماكن تخزين للإقامات الطويلة.",
+      "en": "Tall windows, warm lighting and ample storage for longer stays."
+    },
+    "lng": 36.284715,
+    "lat": 33.516284,
+    "residentialWay": 564835320,
+    "radius": 170
+  },
+  {
+    "id": "old-02",
+    "area": "old",
+    "name": {
+      "ar": "دار الرخام",
+      "en": "Marble Court"
+    },
+    "price": 125,
+    "size": 155,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 5,
+    "type": "house",
+    "images": [
+      "salon",
+      "courtyard",
+      "bedroom",
+      "table"
+    ],
+    "description": {
+      "ar": "صالة شامية بتفاصيل خشبية أصيلة، وفناء داخلي للاجتماع حول البحرة.",
+      "en": "A traditional salon with intricate timber detailing and a courtyard for gathering by the fountain."
+    },
+    "lng": 36.314816,
+    "lat": 33.511091,
+    "residentialWay": 29549636,
+    "radius": 170
+  },
+  {
+    "id": "shaalan-02",
+    "area": "shaalan",
+    "name": {
+      "ar": "بيت القهوة",
+      "en": "The Coffee House"
+    },
+    "price": 125,
+    "size": 115,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "kitchen",
+      "living",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شقة مضيئة قرب متاجر الشعلان، مع مطبخ فسيح ومائدة لأربعة.",
+      "en": "A bright apartment near the shops of Shaalan, with a generous kitchen and a table for four."
+    },
+    "lng": 36.289927,
+    "lat": 33.519949,
+    "residentialWay": 219102858,
+    "radius": 75
+  },
+  {
+    "id": "mezzeh-02",
+    "area": "mezzeh",
+    "name": {
+      "ar": "شقة الصفصاف",
+      "en": "Willow Apartment"
+    },
+    "price": 100,
+    "size": 95,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "studio",
+      "lounge",
+      "terrace"
+    ],
+    "description": {
+      "ar": "غرفة نوم هادئة وشرفة صغيرة، لمحبي الهدوء في قلب المزة.",
+      "en": "A tranquil bedroom and a small balcony in the heart of Mezzeh."
+    },
+    "lng": 36.242999,
+    "lat": 33.503866,
+    "residentialWay": 199423142,
+    "radius": 170
+  },
+  {
+    "id": "villas-02",
+    "area": "villas",
+    "name": {
+      "ar": "شرفة الكرمة",
+      "en": "Vine Terrace"
+    },
+    "price": 175,
+    "size": 170,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "lounge",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شقة واسعة مع جلسة خارجية محاطة بالنباتات، مثالية لقضاء الوقت مع العائلة.",
+      "en": "A spacious apartment with a leafy outdoor sitting area for family gatherings."
+    },
+    "lng": 36.239822,
+    "lat": 33.498675,
+    "residentialWay": 152706611,
+    "radius": 170
+  },
+  {
+    "id": "kafr-02",
+    "area": "kafr",
+    "name": {
+      "ar": "بيت اللوز",
+      "en": "Almond House"
+    },
+    "price": 120,
+    "size": 140,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "living",
+      "bedroom",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "مساحات مشتركة مريحة وثلاث غرف تفصلها أبواب خشبية عن الصالة.",
+      "en": "Comfortable shared spaces and three bedrooms set behind wooden doors off the lounge."
+    },
+    "lng": 36.275677,
+    "lat": 33.496094,
+    "residentialWay": 1576190303,
+    "radius": 90
+  },
+  {
+    "id": "yaafour-02",
+    "area": "yaafour",
+    "name": {
+      "ar": "فيلا الصنوبر",
+      "en": "Pine Villa"
+    },
+    "price": 300,
+    "size": 365,
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "guests": 10,
+    "type": "villa",
+    "images": [
+      "garden",
+      "living",
+      "lounge",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "فيلا فسيحة بمسبح وحديقة مظلّلة، تتّسع للعائلة الكبيرة.",
+      "en": "A spacious villa with a pool and shaded garden for extended family stays."
+    },
+    "lng": 36.093759,
+    "lat": 33.507315,
+    "residentialWay": 621470664,
+    "radius": 170
+  },
+  {
+    "id": "sahnaya-02",
+    "area": "sahnaya",
+    "name": {
+      "ar": "شقة النسيم",
+      "en": "The Breeze Apartment"
+    },
+    "price": 105,
+    "size": 150,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "living",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شرفة مفتوحة وصالة رحبة لقضاء أمسيات الصيف خارج المدينة.",
+      "en": "An airy terrace and a broad living space for summer evenings outside the city."
+    },
+    "lng": 36.225129,
+    "lat": 33.42385,
+    "residentialWay": 316224504,
+    "radius": 170
+  },
+  {
+    "id": "jarash-01",
+    "area": "jarash",
+    "name": {
+      "ar": "بيت الطين",
+      "en": "Clay House"
+    },
+    "price": 98,
+    "size": 110,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "clay",
+      "plum",
+      "lemon",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "تطلّ الصالة على تلال دمشق، وتتّسع الأريكة لجلسة مسائية.",
+      "en": "The lounge looks out towards the hills with a wide sofa for quiet evenings."
+    },
+    "lng": 36.2922,
+    "lat": 33.532366,
+    "residentialWay": 135355781,
+    "radius": 170
+  },
+  {
+    "id": "jarash-02",
+    "area": "jarash",
+    "name": {
+      "ar": "غرفة الورد",
+      "en": "Rose Room"
+    },
+    "price": 85,
+    "size": 74,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "plum",
+      "lemon",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "غرفة نوم مضيئة بستائر خفيفة وخزانة واسعة.",
+      "en": "A bright bedroom with linen curtains and a full wardrobe."
+    },
+    "lng": 36.292006,
+    "lat": 33.53083,
+    "residentialWay": 464329843,
+    "radius": 170
+  },
+  {
+    "id": "dwelaa-01",
+    "area": "dwelaa",
+    "name": {
+      "ar": "بيت الكتّان",
+      "en": "Linen House"
+    },
+    "price": 90,
+    "size": 115,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "living",
+      "kitchen",
+      "bedroom",
+      "lounge"
+    ],
+    "description": {
+      "ar": "تفتح غرفة المعيشة على المائدة، مع شرفة جانبية.",
+      "en": "The living room opens onto the dining area and a side balcony."
+    },
+    "lng": 36.32855,
+    "lat": 33.501274,
+    "residentialWay": 503850520,
+    "radius": 170
+  },
+  {
+    "id": "dwelaa-02",
+    "area": "dwelaa",
+    "name": {
+      "ar": "شقة الفجر",
+      "en": "First Light"
+    },
+    "price": 76,
+    "size": 68,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "studio",
+      "bedroom",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "ركن طعام صغير قرب النافذة وسرير لشخصين.",
+      "en": "A compact dining nook by the window and a double bed."
+    },
+    "lng": 36.329799,
+    "lat": 33.502334,
+    "residentialWay": 503850520,
+    "radius": 104
+  },
+  {
+    "id": "sarouja-01",
+    "area": "sarouja",
+    "name": {
+      "ar": "دار الزهر",
+      "en": "Blossom Court"
+    },
+    "price": 128,
+    "size": 175,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "house",
+    "images": [
+      "courtyard",
+      "living",
+      "lounge",
+      "terrace"
+    ],
+    "description": {
+      "ar": "تجتمع غرف البيت حول باحة مظلّلة فيها بحرة حجرية.",
+      "en": "Rooms open onto a shaded courtyard with a stone fountain."
+    },
+    "lng": 36.29823,
+    "lat": 33.517269,
+    "residentialWay": 464324404,
+    "radius": 170
+  },
+  {
+    "id": "rukn-01",
+    "area": "rukn",
+    "name": {
+      "ar": "شرفة الجبل",
+      "en": "Mountain Balcony"
+    },
+    "price": 110,
+    "size": 125,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "lounge",
+      "clay",
+      "plum"
+    ],
+    "description": {
+      "ar": "شرفة تتّسع لكرسيين وصالة تستقبل ضوء الصباح.",
+      "en": "Two balcony chairs catch the morning sun just outside the living room."
+    },
+    "lng": 36.297616,
+    "lat": 33.539354,
+    "residentialWay": 135355781,
+    "radius": 170
+  },
+  {
+    "id": "rukn-02",
+    "area": "rukn",
+    "name": {
+      "ar": "مائدة الليمون",
+      "en": "Lemon Table"
+    },
+    "price": 92,
+    "size": 98,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lemon",
+      "terrace",
+      "clay",
+      "plum"
+    ],
+    "description": {
+      "ar": "مطبخ خشبي مفتوح على مائدة العائلة.",
+      "en": "An oak kitchen shares the room with the family dining table."
+    },
+    "lng": 36.295773,
+    "lat": 33.539354,
+    "residentialWay": 135355781,
+    "radius": 170
+  },
+  {
+    "id": "artuz-01",
+    "area": "artuz",
+    "name": {
+      "ar": "بيت القمح",
+      "en": "Wheat House"
+    },
+    "price": 68,
+    "size": 94,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "clay",
+      "plum",
+      "lemon"
+    ],
+    "description": {
+      "ar": "صالة بجلوس منخفض وغرفتان تفصل بينهما ردهة.",
+      "en": "A lounge with low seating and two bedrooms across the hall."
+    },
+    "lng": 36.147787,
+    "lat": 33.421017,
+    "residentialWay": 316227338,
+    "radius": 170
+  },
+  {
+    "id": "artuz-02",
+    "area": "artuz",
+    "name": {
+      "ar": "شقة السهل",
+      "en": "Fields Apartment"
+    },
+    "price": 79,
+    "size": 121,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "clay",
+      "plum",
+      "lemon",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "نوافذ عريضة ومقعد للقراءة عند طرف الصالة.",
+      "en": "Broad windows and a reading seat at the end of the lounge."
+    },
+    "lng": 36.146237,
+    "lat": 33.420289,
+    "residentialWay": 316227338,
+    "radius": 170
+  },
+  {
+    "id": "jaramana-01",
+    "area": "jaramana",
+    "name": {
+      "ar": "بيت المائدة",
+      "en": "The Family Table"
+    },
+    "price": 95,
+    "size": 143,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "lemon",
+      "kitchen",
+      "bedroom",
+      "living"
+    ],
+    "description": {
+      "ar": "مائدة خشبية كبيرة ومطبخ مجهّز لإقامة طويلة.",
+      "en": "A large timber table and a kitchen equipped for longer stays."
+    },
+    "lng": 36.348311,
+    "lat": 33.486416,
+    "residentialWay": 1328412655,
+    "radius": 170
+  },
+  {
+    "id": "jaramana-02",
+    "area": "jaramana",
+    "name": {
+      "ar": "شقة السكون",
+      "en": "Still House"
+    },
+    "price": 70,
+    "size": 72,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "bedroom",
+      "kitchen",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "غرفة نوم منفصلة عن الصالة وستائر تحجب الضوء.",
+      "en": "The bedroom sits apart from the lounge and has blackout curtains."
+    },
+    "lng": 36.34676,
+    "lat": 33.485689,
+    "residentialWay": 1328412655,
+    "radius": 170
+  },
+  {
+    "id": "qudsaya-01",
+    "area": "qudsaya",
+    "name": {
+      "ar": "شرفة الوادي",
+      "en": "Valley Terrace"
+    },
+    "price": 114,
+    "size": 134,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "bedroom",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "مساحة للجلوس في الخارج وغرفتان مطلّتان على الحي.",
+      "en": "Outdoor seating and two bedrooms overlooking the neighbourhood."
+    },
+    "lng": 36.215753,
+    "lat": 33.547492,
+    "residentialWay": 186667719,
+    "radius": 170
+  },
+  {
+    "id": "qudsaya-02",
+    "area": "qudsaya",
+    "name": {
+      "ar": "شقة الزيزفون",
+      "en": "Linden Apartment"
+    },
+    "price": 105,
+    "size": 149,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "living",
+      "lounge",
+      "terrace",
+      "clay"
+    ],
+    "description": {
+      "ar": "صالة عائلية واسعة بأرائك فاتحة ومائدة مستديرة.",
+      "en": "A spacious family room with pale sofas and a round table."
+    },
+    "lng": 36.21488,
+    "lat": 33.546198,
+    "residentialWay": 186667719,
+    "radius": 170
+  },
+  {
+    "id": "ashrafia-01",
+    "area": "ashrafia",
+    "name": {
+      "ar": "بيت الزعتر",
+      "en": "Thyme House"
+    },
+    "price": 84,
+    "size": 101,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "kitchen",
+      "lounge",
+      "terrace",
+      "clay"
+    ],
+    "description": {
+      "ar": "مطبخ واسع ومساحة عمل قرب النافذة.",
+      "en": "A generous kitchen and a work surface by the window."
+    },
+    "lng": 36.240007,
+    "lat": 33.432923,
+    "residentialWay": 316224503,
+    "radius": 170
+  },
+  {
+    "id": "sabura-01",
+    "area": "sabura",
+    "name": {
+      "ar": "فيلا السنديان",
+      "en": "Oak Villa"
+    },
+    "price": 195,
+    "size": 282,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "guests": 8,
+    "type": "villa",
+    "images": [
+      "villa",
+      "lounge",
+      "bedroom",
+      "garden"
+    ],
+    "description": {
+      "ar": "حديقة تحيط بالمسبح وغرف نوم في الطابق العلوي.",
+      "en": "A garden wraps around the pool with bedrooms upstairs."
+    },
+    "lng": 36.125334,
+    "lat": 33.51528,
+    "residentialWay": 607911972,
+    "radius": 170
+  },
+  {
+    "id": "sabura-02",
+    "area": "sabura",
+    "name": {
+      "ar": "فيلا الظلال",
+      "en": "Garden Shade Villa"
+    },
+    "price": 220,
+    "size": 320,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "guests": 8,
+    "type": "villa",
+    "images": [
+      "garden",
+      "bedroom",
+      "villa",
+      "lounge"
+    ],
+    "description": {
+      "ar": "جلسة تحت الأشجار ومسبح خاص للعائلة.",
+      "en": "A shaded spot beneath the trees beside a private family pool."
+    },
+    "lng": 36.124461,
+    "lat": 33.513986,
+    "residentialWay": 607911972,
+    "radius": 170
+  },
+  {
+    "id": "azizia-01",
+    "area": "azizia",
+    "name": {
+      "ar": "شرفة العزيزية",
+      "en": "Azizia Balcony"
+    },
+    "price": 78,
+    "size": 120,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "skyline",
+      "plum",
+      "lemon",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "باب زجاجي يصل الصالة بشرفة صغيرة تتّسع لشخصين.",
+      "en": "A glass door connects the lounge to a small balcony for two."
+    },
+    "lng": 37.150886,
+    "lat": 36.208975,
+    "residentialWay": 370083735,
+    "radius": 170
+  },
+  {
+    "id": "azizia-02",
+    "area": "azizia",
+    "name": {
+      "ar": "شقة البنفسج",
+      "en": "Violet Apartment"
+    },
+    "price": 64,
+    "size": 86,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "plum",
+      "lemon",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "تدخل الشمس من باب الشرفة وتضيء السجادة المنسوجة.",
+      "en": "Sunlight from the balcony falls across the woven rug."
+    },
+    "lng": 37.152789,
+    "lat": 36.208975,
+    "residentialWay": 370083735,
+    "radius": 170
+  },
+  {
+    "id": "newaleppo-01",
+    "area": "newaleppo",
+    "name": {
+      "ar": "شقة اللؤلؤ",
+      "en": "Pearl Apartment"
+    },
+    "price": 82,
+    "size": 154,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "living",
+      "kitchen",
+      "bedroom",
+      "lounge"
+    ],
+    "description": {
+      "ar": "غرفة معيشة كبيرة بألوان هادئة ومائدة قرب النوافذ.",
+      "en": "A soft-toned living room with a table beside the windows."
+    },
+    "lng": 37.098057,
+    "lat": 36.199947,
+    "residentialWay": 448746685,
+    "radius": 170
+  },
+  {
+    "id": "newaleppo-02",
+    "area": "newaleppo",
+    "name": {
+      "ar": "مطبخ الدار",
+      "en": "The Kitchen Table"
+    },
+    "price": 70,
+    "size": 113,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lemon",
+      "bedroom",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "مائدة طويلة قرب الموقد ورفوف مفتوحة للأواني.",
+      "en": "A long table by the stove and open shelves for crockery."
+    },
+    "lng": 37.098959,
+    "lat": 36.198654,
+    "residentialWay": 586894877,
+    "radius": 170
+  },
+  {
+    "id": "jdeida-01",
+    "area": "jdeida",
+    "name": {
+      "ar": "دار الليمون",
+      "en": "Lemon Court"
+    },
+    "price": 99,
+    "size": 195,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "house",
+    "images": [
+      "limestone",
+      "vault",
+      "bedroom",
+      "table"
+    ],
+    "description": {
+      "ar": "تظلّل شجرة الليمون بحرة تتوسّط الأقواس الحجرية.",
+      "en": "A lemon tree shades the fountain between limestone arches."
+    },
+    "lng": 37.155982,
+    "lat": 36.207296,
+    "residentialWay": 1147746191,
+    "radius": 170
+  },
+  {
+    "id": "jdeida-02",
+    "area": "jdeida",
+    "name": {
+      "ar": "بيت العقد",
+      "en": "The Vaulted House"
+    },
+    "price": 92,
+    "size": 154,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "house",
+    "images": [
+      "vault",
+      "bedroom",
+      "table",
+      "limestone"
+    ],
+    "description": {
+      "ar": "تحت القبو الحجري جلسة طويلة وسجاد أحمر منسوج.",
+      "en": "Long benches and a woven red rug beneath a stone vault."
+    },
+    "lng": 37.154204,
+    "lat": 36.20675,
+    "residentialWay": 1147746229,
+    "radius": 170
+  },
+  {
+    "id": "hamdaniya-01",
+    "area": "hamdaniya",
+    "name": {
+      "ar": "شقة الصباح",
+      "en": "Morning Room"
+    },
+    "price": 59,
+    "size": 102,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "terrace",
+      "clay",
+      "plum"
+    ],
+    "description": {
+      "ar": "غرفتان وصالة تصلح لاجتماع العائلة بعد يوم طويل.",
+      "en": "Two bedrooms and a lounge for gathering after a long day."
+    },
+    "lng": 37.107653,
+    "lat": 36.181031,
+    "residentialWay": 220442713,
+    "radius": 170
+  },
+  {
+    "id": "hamdaniya-02",
+    "area": "hamdaniya",
+    "name": {
+      "ar": "استوديو النحاس",
+      "en": "Copper Studio"
+    },
+    "price": 48,
+    "size": 60,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "studio",
+      "clay",
+      "plum",
+      "lemon"
+    ],
+    "description": {
+      "ar": "سرير مزدوج وركن طعام في مساحة واحدة.",
+      "en": "A double bed and dining corner share one open space."
+    },
+    "lng": 37.107052,
+    "lat": 36.182486,
+    "residentialWay": 220442713,
+    "radius": 170
+  },
+  {
+    "id": "sayf-01",
+    "area": "zahraa",
+    "name": {
+      "ar": "شقة النسج",
+      "en": "Loom Apartment"
+    },
+    "price": 62,
+    "size": 107,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "bedroom",
+      "plum",
+      "lemon",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "أغطية قطنية وخزانة في كل غرفة نوم.",
+      "en": "Cotton bedding and a wardrobe in each bedroom."
+    },
+    "lng": 37.096992,
+    "lat": 36.224051,
+    "residentialWay": 377128299,
+    "radius": 170
+  },
+  {
+    "id": "sayf-02",
+    "area": "zahraa",
+    "name": {
+      "ar": "بيت الإطلالة",
+      "en": "The Lookout"
+    },
+    "price": 65,
+    "size": 118,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "skyline",
+      "lemon",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شرفة مفتوحة على المدينة وطاولة صغيرة للقهوة.",
+      "en": "A city-facing balcony with a little coffee table."
+    },
+    "lng": 37.09629,
+    "lat": 36.222676,
+    "residentialWay": 377128299,
+    "radius": 170
+  },
+  {
+    "id": "andalus-01",
+    "area": "andalus",
+    "name": {
+      "ar": "شقة الأندلس",
+      "en": "Andalus Apartment"
+    },
+    "price": 74,
+    "size": 129,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "plum",
+      "kitchen",
+      "bedroom",
+      "living"
+    ],
+    "description": {
+      "ar": "إضاءة جانبية للقراءة وأثاث من خشب الجوز.",
+      "en": "Bedside reading lights and walnut furniture."
+    },
+    "lng": 37.121294,
+    "lat": 36.221492,
+    "residentialWay": 204091791,
+    "radius": 170
+  },
+  {
+    "id": "andalus-02",
+    "area": "andalus",
+    "name": {
+      "ar": "بيت الشرفة",
+      "en": "Balcony House"
+    },
+    "price": 86,
+    "size": 160,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "terrace",
+      "bedroom",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "جلسة في الهواء الطلق تتّصل بغرفة المعيشة.",
+      "en": "Outdoor seating directly off the living room."
+    },
+    "lng": 37.119891,
+    "lat": 36.222463,
+    "residentialWay": 204091791,
+    "radius": 170
+  },
+  {
+    "id": "khalidiya-01",
+    "area": "khalidiya",
+    "name": {
+      "ar": "شقة الفستق",
+      "en": "Pistachio Apartment"
+    },
+    "price": 58,
+    "size": 102,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "kitchen",
+      "living",
+      "lounge",
+      "terrace"
+    ],
+    "description": {
+      "ar": "مطبخ مجهّز مع مساحة تخزين لمستلزمات الإقامة.",
+      "en": "An equipped kitchen with room to store supplies for your stay."
+    },
+    "lng": 37.117738,
+    "lat": 36.229027,
+    "residentialWay": 220387599,
+    "radius": 170
+  },
+  {
+    "id": "khalidiya-02",
+    "area": "khalidiya",
+    "name": {
+      "ar": "بيت القطن",
+      "en": "Cotton House"
+    },
+    "price": 68,
+    "size": 116,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "living",
+      "lounge",
+      "terrace",
+      "clay"
+    ],
+    "description": {
+      "ar": "نوافذ تمتدّ على طول الصالة ومقعد للقراءة.",
+      "en": "Windows run along the living room beside a reading chair."
+    },
+    "lng": 37.119342,
+    "lat": 36.228299,
+    "residentialWay": 220387599,
+    "radius": 170
+  },
+  {
+    "id": "daraa-01",
+    "area": "daraa",
+    "name": {
+      "ar": "بيت السنابل",
+      "en": "Wheatfield House"
+    },
+    "price": 54,
+    "size": 110,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lemon",
+      "kitchen",
+      "bedroom",
+      "living"
+    ],
+    "description": {
+      "ar": "يلتقي المطبخ بالمائدة تحت ضوء النافذة الواسعة.",
+      "en": "The kitchen and dining table share light from a broad window."
+    },
+    "lng": 36.106796,
+    "lat": 32.622805,
+    "residentialWay": 166727365,
+    "radius": 170
+  },
+  {
+    "id": "daraa-02",
+    "area": "daraa",
+    "name": {
+      "ar": "شقة الندى",
+      "en": "Dew Apartment"
+    },
+    "price": 46,
+    "size": 78,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "plum",
+      "bedroom",
+      "living",
+      "lounge"
+    ],
+    "description": {
+      "ar": "غرفة هادئة بألوان دافئة وباب يفتح على الشرفة.",
+      "en": "A quiet, warm-toned bedroom opening onto the balcony."
+    },
+    "lng": 36.105164,
+    "lat": 32.622239,
+    "residentialWay": 166727365,
+    "radius": 170
+  },
+  {
+    "id": "daraa-03",
+    "area": "daraa",
+    "name": {
+      "ar": "شقة التلال",
+      "en": "The Hills Flat"
+    },
+    "price": 63,
+    "size": 147,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "clay",
+      "living",
+      "lounge",
+      "plum"
+    ],
+    "description": {
+      "ar": "أريكة بلون الطين تحت نافذة تمتدّ بعرض الغرفة.",
+      "en": "A terracotta sofa beneath a window as wide as the room."
+    },
+    "lng": 36.10718,
+    "lat": 32.621349,
+    "residentialWay": 166727365,
+    "radius": 170
+  },
+  {
+    "id": "sahari-01",
+    "area": "sahari",
+    "name": {
+      "ar": "بيت الزيت",
+      "en": "Olive Oil House"
+    },
+    "price": 50,
+    "size": 106,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "bedroom",
+      "lounge",
+      "clay",
+      "plum"
+    ],
+    "description": {
+      "ar": "غرفتان منفصلتان ومطبخ يتّسع لتحضير وجبة عائلية.",
+      "en": "Separate bedrooms and a kitchen with room for family cooking."
+    },
+    "lng": 36.099424,
+    "lat": 32.62317,
+    "residentialWay": 166727365,
+    "radius": 170
+  },
+  {
+    "id": "sahari-02",
+    "area": "sahari",
+    "name": {
+      "ar": "شقة السحاري",
+      "en": "Sahari Apartment"
+    },
+    "price": 56,
+    "size": 122,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lounge",
+      "clay",
+      "plum",
+      "lemon"
+    ],
+    "description": {
+      "ar": "ركن للقراءة وصالة تتّسع لأربعة أشخاص.",
+      "en": "A reading corner and a sitting room for four."
+    },
+    "lng": 36.097888,
+    "lat": 32.622442,
+    "residentialWay": 166727365,
+    "radius": 170
+  },
+  {
+    "id": "western-01",
+    "area": "western",
+    "name": {
+      "ar": "بيت الغرب",
+      "en": "West House"
+    },
+    "price": 61,
+    "size": 150,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "apt",
+    "images": [
+      "living",
+      "plum",
+      "lemon",
+      "kitchen"
+    ],
+    "description": {
+      "ar": "غرفة جلوس بأثاث فاتح تتّصل بمائدة الطعام.",
+      "en": "A pale furnished sitting room beside the dining area."
+    },
+    "lng": 36.077815,
+    "lat": 32.641513,
+    "residentialWay": 173875228,
+    "radius": 170
+  },
+  {
+    "id": "western-02",
+    "area": "western",
+    "name": {
+      "ar": "شقة التينة",
+      "en": "Fig Flat"
+    },
+    "price": 43,
+    "size": 72,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "guests": 2,
+    "type": "apt",
+    "images": [
+      "studio",
+      "lemon",
+      "kitchen",
+      "bedroom"
+    ],
+    "description": {
+      "ar": "شقة صغيرة بمائدة لشخصين وسرير قرب النافذة.",
+      "en": "A small flat with a table for two and a bed by the window."
+    },
+    "lng": 36.076183,
+    "lat": 32.640947,
+    "residentialWay": 173875228,
+    "radius": 170
+  },
+  {
+    "id": "bosra-01",
+    "area": "bosra",
+    "name": {
+      "ar": "دار البازلت",
+      "en": "Basalt Court"
+    },
+    "price": 72,
+    "size": 168,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "guests": 6,
+    "type": "house",
+    "images": [
+      "basalt",
+      "plum",
+      "table",
+      "arch"
+    ],
+    "description": {
+      "ar": "تظلّل زيتونة مقعدًا حجريًا في باحة من البازلت.",
+      "en": "An olive tree shades a stone bench in the basalt courtyard."
+    },
+    "lng": 36.480605,
+    "lat": 32.519165,
+    "residentialWay": 207220452,
+    "radius": 170
+  },
+  {
+    "id": "bosra-02",
+    "area": "bosra",
+    "name": {
+      "ar": "بيت القوس",
+      "en": "Arch House"
+    },
+    "price": 67,
+    "size": 139,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "house",
+    "images": [
+      "arch",
+      "plum",
+      "table",
+      "basalt"
+    ],
+    "description": {
+      "ar": "قوس من الحجر الأسود يطلّ على صالة بأرائك قطنية.",
+      "en": "A dark stone arch frames a lounge with cotton sofas."
+    },
+    "lng": 36.478975,
+    "lat": 32.518599,
+    "residentialWay": 207220458,
+    "radius": 170
+  },
+  {
+    "id": "bosra-03",
+    "area": "bosra",
+    "name": {
+      "ar": "بيت الحقل",
+      "en": "Field House"
+    },
+    "price": 52,
+    "size": 113,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "guests": 4,
+    "type": "apt",
+    "images": [
+      "lemon",
+      "living",
+      "lounge",
+      "clay"
+    ],
+    "description": {
+      "ar": "مائدة خشبية بجوار المطبخ وغرفتان للراحة.",
+      "en": "A timber table next to the kitchen and two bedrooms."
+    },
+    "lng": 36.479263,
+    "lat": 32.520135,
+    "residentialWay": 207220458,
+    "radius": 170
+  }
+]

@@ -1,0 +1,157 @@
+/* Brand tokens. The interface excludes the success and series-b swatches. */
+:root {
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 40px;
+  --space-section: 64px;
+  --space-spread: 104px;
+  --radius-detail: 4px;
+  --radius-control: 8px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --radius-threshold: 50% 50% 2% 2% / 19% 19% 2% 2%;
+  --shadow-paper: 0 5px 18px #321E1F0D;
+  --shadow-lift: 0 18px 55px #321E1F22;
+  --motion-quick: 140ms;
+  --motion-step: 260ms;
+  --motion-enter: 480ms;
+  --motion-open: 720ms;
+  --motion-ease: cubic-bezier(.22,.8,.26,1);
+  --motion-reduced: 1ms;
+  --font-arDisplay: Naskh;
+  --font-arBody: Alexandria;
+  --font-enDisplay: Lora;
+  --font-enBody: Manrope;
+  --weight-body: 400;
+  --weight-label: 600;
+  --weight-display: 700;
+  --type-display: 76px;
+  --type-display-line: 98px;
+  --type-title: 52px;
+  --type-title-line: 72px;
+  --type-heading: 36px;
+  --type-heading-line: 52px;
+  --type-subhead: 24px;
+  --type-subhead-line: 36px;
+  --type-body: 17px;
+  --type-body-line: 31px;
+  --type-label: 14px;
+  --type-label-line: 23px;
+  --type-caption: 12px;
+  --type-caption-line: 20px;
+}
+@media(max-width:680px){:root{
+  --type-display: 40px;
+  --type-display-line: 56px;
+  --type-title: 36px;
+  --type-title-line: 50px;
+  --type-heading: 27px;
+  --type-heading-line: 40px;
+  --type-subhead: 21px;
+  --type-subhead-line: 32px;
+  --type-body: 16px;
+  --type-body-line: 29px;
+  --type-label: 14px;
+  --type-label-line: 23px;
+  --type-caption: 12px;
+  --type-caption-line: 20px;
+}}
+:root,:root[data-theme="light"]{
+  color-scheme:light;
+  --lead: #7C3053;
+  --contrast: #FFFFFF;
+  --apricot: #FFD18A;
+  --rose: #E4ACB6;
+  --paper: #FCF8F3;
+  --surface: #FFFFFF;
+  --ink: #321E1F;
+  --quiet: #5B4650;
+  --line: #DFD1CD;
+  --link: #7C3053;
+  --hover: #642341;
+  --pressed: #4F1933;
+  --pending: #805114;
+  --error: #A13238;
+  --info: #305F83;
+  --series-a: #7C3053;
+  --series-c: #465D8D;
+  --series-d: #87591C;
+}
+:root[data-theme="dark"]{
+  --lead: #7C3053;
+  --contrast: #FFFFFF;
+  --apricot: #FFDBA1;
+  --rose: #E7ABBA;
+  color-scheme:dark;
+  --paper: #261B22;
+  --surface: #382630;
+  --ink: #FFF4F6;
+  --quiet: #E4C1D0;
+  --line: #674955;
+  --link: #FFD18A;
+  --hover: #702849;
+  --pressed: #591933;
+  --pending: #F9CC7A;
+  --error: #FFAFAF;
+  --info: #A9D3F4;
+  --series-a: #E7ABBA;
+  --series-c: #B8C9FA;
+  --series-d: #FFDBA1;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){
+  --lead: #7C3053;
+  --contrast: #FFFFFF;
+  --apricot: #FFDBA1;
+  --rose: #E7ABBA;
+  color-scheme:dark;
+  --paper: #261B22;
+  --surface: #382630;
+  --ink: #FFF4F6;
+  --quiet: #E4C1D0;
+  --line: #674955;
+  --link: #FFD18A;
+  --hover: #702849;
+  --pressed: #591933;
+  --pending: #F9CC7A;
+  --error: #FFAFAF;
+  --info: #A9D3F4;
+  --series-a: #E7ABBA;
+  --series-c: #B8C9FA;
+  --series-d: #FFDBA1;
+}}
+@media(prefers-reduced-motion:reduce){:root{--motion-quick:1ms;--motion-step:1ms;--motion-enter:1ms;--motion-open:1ms}}
+
+/* Product roles and elements, derived from the two brand palettes. */
+:root {
+  --font-ar:var(--font-arBody),sans-serif;
+  --font-en:var(--font-enBody),sans-serif;
+  --font:var(--font-en);
+  --display:var(--font-enDisplay),serif;
+  --sm:var(--radius-control); --radius:var(--radius-card); --lg:var(--radius-card);
+  --pill:var(--radius-pill); --round:50%;
+  --header:88px; --tab:72px; --gutter:max(6vw, (100vw - 1320px)/2);
+  --soft:color-mix(in srgb,var(--paper) 56%,var(--line));
+  --tint:color-mix(in srgb,var(--rose) 22%,var(--surface));
+  --glass:rgb(255 255 255 / .18); --fog:rgb(255 255 255 / .48);
+  --veil:rgb(38 27 34 / .76); --white-glow:rgb(255 255 255 / .9);
+  --shade:rgb(50 30 31 / .14); --shadow:var(--shadow-paper);
+  --map-land:light-dark(#F1E8DB,#372B31);
+  --map-district:light-dark(#E2D3C1,#514046);
+  --map-outline:var(--paper);
+  --map-sea:light-dark(#D8E0E7,#3B4352);
+  --map-river:light-dark(#8298AE,#9AAEC1);
+  --map-river-ink:var(--info);
+  --map-hill:light-dark(#CEAF96,#946F61);
+  --map-grove:light-dark(#DAC0AF,#63494A);
+  --map-road:light-dark(#FFFCF7,#705A63);
+  --map-artery:light-dark(#FFF1D8,#A58D81);
+  --map-road-edge:light-dark(#CCAF98,#4A3842);
+  --map-coast:var(--apricot);
+  --map-active:var(--lead);
+}
+:root[lang=ar] {--font:var(--font-ar);--display:var(--font-arDisplay),serif}
+@media(max-width:1024px) {:root {--gutter:4vw}}
+@media(max-width:767px) {:root {--header:72px;--gutter:20px}}

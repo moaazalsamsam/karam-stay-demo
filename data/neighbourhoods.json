@@ -1,0 +1,406 @@
+[
+  {
+    "id": "malki",
+    "region": "damascus",
+    "name": {
+      "ar": "المالكي",
+      "en": "Malki"
+    },
+    "lng": 36.2756005,
+    "lat": 33.5201655,
+    "osmNode": 10184813067,
+    "sourceName": "تمثال عدنان المالكي",
+    "sourceType": "feature"
+  },
+  {
+    "id": "abu",
+    "region": "damascus",
+    "name": {
+      "ar": "أبو رمانة",
+      "en": "Abu Rummaneh"
+    },
+    "lng": 36.2852965,
+    "lat": 33.515718,
+    "osmNode": 8661449117,
+    "sourceName": "مكتب جرير وعماد قنواتي ابو رمانة",
+    "sourceType": "feature"
+  },
+  {
+    "id": "shaalan",
+    "region": "damascus",
+    "name": {
+      "ar": "الشعلان",
+      "en": "Shaalan"
+    },
+    "lng": 36.28969,
+    "lat": 33.5192345,
+    "osmNode": 10008600934,
+    "sourceName": "صيدلية الشعلان",
+    "sourceType": "feature"
+  },
+  {
+    "id": "old",
+    "region": "damascus",
+    "name": {
+      "ar": "دمشق القديمة",
+      "en": "Old City"
+    },
+    "lng": 36.3157045,
+    "lat": 33.511064,
+    "osmNode": 12506635864,
+    "sourceName": "باب توما",
+    "sourceType": "quarter"
+  },
+  {
+    "id": "mezzeh",
+    "region": "damascus",
+    "name": {
+      "ar": "المزة",
+      "en": "Mezzeh"
+    },
+    "lng": 36.2439205,
+    "lat": 33.5039875,
+    "osmNode": 12506635862,
+    "sourceName": "المزة",
+    "sourceType": "town"
+  },
+  {
+    "id": "villas",
+    "region": "damascus",
+    "name": {
+      "ar": "فيلات المزة الغربية",
+      "en": "Mezzeh West Villas"
+    },
+    "lng": 36.240452,
+    "lat": 33.497826,
+    "osmNode": 319943803,
+    "sourceName": "كازية الفيلات الغربية",
+    "sourceType": "feature"
+  },
+  {
+    "id": "kafr",
+    "region": "damascus",
+    "name": {
+      "ar": "كفرسوسة",
+      "en": "Kafr Souseh"
+    },
+    "lng": 36.274772,
+    "lat": 33.4960805,
+    "osmNode": 10008340417,
+    "sourceName": "جامع كفرسوسة الكبير",
+    "sourceType": "feature"
+  },
+  {
+    "id": "dummar",
+    "region": "damascus",
+    "name": {
+      "ar": "مشروع دمر",
+      "en": "Dummar Project"
+    },
+    "lng": 36.235902,
+    "lat": 33.529339,
+    "osmNode": 7242281387,
+    "sourceName": "بلدية مشروع دمر",
+    "sourceType": "feature"
+  },
+  {
+    "id": "jarash",
+    "region": "damascus",
+    "name": {
+      "ar": "أبو جرش",
+      "en": "Abu Jarash"
+    },
+    "lng": 36.292103,
+    "lat": 33.531598,
+    "osmNode": 1119950317,
+    "sourceName": "أبو جرش",
+    "sourceType": "quarter"
+  },
+  {
+    "id": "dwelaa",
+    "region": "damascus",
+    "name": {
+      "ar": "دويلعة",
+      "en": "Dwelaa"
+    },
+    "lng": 36.3291745,
+    "lat": 33.501804,
+    "osmNode": 12506635870,
+    "sourceName": "دويلعة",
+    "sourceType": "town"
+  },
+  {
+    "id": "sarouja",
+    "region": "damascus",
+    "name": {
+      "ar": "ساروجة",
+      "en": "Sarouja"
+    },
+    "lng": 36.29823,
+    "lat": 33.517269,
+    "osmNode": 12506635865,
+    "sourceName": "ساروجة",
+    "sourceType": "town"
+  },
+  {
+    "id": "rukn",
+    "region": "damascus",
+    "name": {
+      "ar": "ركن الدين",
+      "en": "Rukn al-Din"
+    },
+    "lng": 36.2966945,
+    "lat": 33.539354,
+    "osmNode": 12506635866,
+    "sourceName": "ركن الدين",
+    "sourceType": "town"
+  },
+  {
+    "id": "yaafour",
+    "region": "rif",
+    "name": {
+      "ar": "يعفور",
+      "en": "Yaafour"
+    },
+    "lng": 36.094583,
+    "lat": 33.507598,
+    "osmNode": 316959539,
+    "sourceName": "مدينة يعفور الجديدة",
+    "sourceType": "village"
+  },
+  {
+    "id": "sahnaya",
+    "region": "rif",
+    "name": {
+      "ar": "صحنايا",
+      "en": "Sahnaya"
+    },
+    "lng": 36.2255645,
+    "lat": 33.423203,
+    "osmNode": 567045913,
+    "sourceName": "صحنايا",
+    "sourceType": "town"
+  },
+  {
+    "id": "jdeidet",
+    "region": "rif",
+    "name": {
+      "ar": "جديدة عرطوز",
+      "en": "Jdeidet Artouz"
+    },
+    "lng": 36.163009,
+    "lat": 33.438487,
+    "osmNode": 12290359493,
+    "sourceName": "جديدة عرطوز",
+    "sourceType": "town"
+  },
+  {
+    "id": "artuz",
+    "region": "rif",
+    "name": {
+      "ar": "عرطوز",
+      "en": "Artouz"
+    },
+    "lng": 36.147012,
+    "lat": 33.420653,
+    "osmNode": 12348880046,
+    "sourceName": "عرطوز",
+    "sourceType": "town"
+  },
+  {
+    "id": "jaramana",
+    "region": "rif",
+    "name": {
+      "ar": "جرمانا",
+      "en": "Jaramana"
+    },
+    "lng": 36.3475355,
+    "lat": 33.4860525,
+    "osmNode": 573517691,
+    "sourceName": "جرمانا",
+    "sourceType": "city"
+  },
+  {
+    "id": "qudsaya",
+    "region": "rif",
+    "name": {
+      "ar": "قدسيا",
+      "en": "Qudsaya"
+    },
+    "lng": 36.2153165,
+    "lat": 33.546845,
+    "osmNode": 567030702,
+    "sourceName": "قدسيا",
+    "sourceType": "town"
+  },
+  {
+    "id": "ashrafia",
+    "region": "rif",
+    "name": {
+      "ar": "أشرفية صحنايا",
+      "en": "Ashrafiyat Sahnaya"
+    },
+    "lng": 36.240007,
+    "lat": 33.432923,
+    "osmNode": 3887032459,
+    "sourceName": "أشرفية",
+    "sourceType": "town"
+  },
+  {
+    "id": "sabura",
+    "region": "rif",
+    "name": {
+      "ar": "الصبورة",
+      "en": "Sabura"
+    },
+    "lng": 36.1248975,
+    "lat": 33.514633,
+    "osmNode": 567052233,
+    "sourceName": "الصبورة",
+    "sourceType": "town"
+  },
+  {
+    "id": "azizia",
+    "region": "aleppo",
+    "name": {
+      "ar": "العزيزية",
+      "en": "Azizia"
+    },
+    "lng": 37.1518375,
+    "lat": 36.208975,
+    "osmNode": 4477796658,
+    "sourceName": "حي العزيزيه",
+    "sourceType": "neighbourhood"
+  },
+  {
+    "id": "newaleppo",
+    "region": "aleppo",
+    "name": {
+      "ar": "حلب الجديدة",
+      "en": "New Aleppo"
+    },
+    "lng": 37.098508,
+    "lat": 36.1993005,
+    "osmNode": 3804937106,
+    "sourceName": "حي حلب الجديدة",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "jdeida",
+    "region": "aleppo",
+    "name": {
+      "ar": "الجديدة",
+      "en": "Al-Jdayde"
+    },
+    "lng": 37.1572347,
+    "lat": 36.206719,
+    "osmNode": 1839883969,
+    "sourceName": "الجديدة",
+    "sourceType": "neighbourhood",
+    "informal": true
+  },
+  {
+    "id": "hamdaniya",
+    "region": "aleppo",
+    "name": {
+      "ar": "الحمدانية",
+      "en": "Hamdaniya"
+    },
+    "lng": 37.1073525,
+    "lat": 36.1817585,
+    "osmNode": 3804941187,
+    "sourceName": "حي الحمدانية",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "zahraa",
+    "region": "aleppo",
+    "name": {
+      "ar": "الزهراء",
+      "en": "Zahraa"
+    },
+    "lng": 37.096641,
+    "lat": 36.2233635,
+    "osmNode": 3805788564,
+    "sourceName": "حي الزهراء",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "andalus",
+    "region": "aleppo",
+    "name": {
+      "ar": "الأندلس",
+      "en": "Andalus"
+    },
+    "lng": 37.1205925,
+    "lat": 36.2219775,
+    "osmNode": 3805814024,
+    "sourceName": "حي الاندلس",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "khalidiya",
+    "region": "aleppo",
+    "name": {
+      "ar": "الخالدية",
+      "en": "Khalidiya"
+    },
+    "lng": 37.11854,
+    "lat": 36.228663,
+    "osmNode": 3805799823,
+    "sourceName": "حي الخالدية",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "daraa",
+    "region": "daraa",
+    "name": {
+      "ar": "درعا",
+      "en": "Daraa"
+    },
+    "lng": 36.10638,
+    "lat": 32.622131,
+    "osmNode": 573516235,
+    "sourceName": "درعا",
+    "sourceType": "city"
+  },
+  {
+    "id": "sahari",
+    "region": "daraa",
+    "name": {
+      "ar": "السحاري",
+      "en": "Sahari"
+    },
+    "lng": 36.098656,
+    "lat": 32.622806,
+    "osmNode": 5718772489,
+    "sourceName": "السحاري",
+    "sourceType": "neighbourhood"
+  },
+  {
+    "id": "western",
+    "region": "daraa",
+    "name": {
+      "ar": "ضاحية درعا",
+      "en": "Western Suburb"
+    },
+    "lng": 36.076999,
+    "lat": 32.64123,
+    "osmNode": 1846284982,
+    "sourceName": "ضاحية درعا",
+    "sourceType": "suburb"
+  },
+  {
+    "id": "bosra",
+    "region": "daraa",
+    "name": {
+      "ar": "بصرى الشام",
+      "en": "Bosra"
+    },
+    "lng": 36.4796143,
+    "lat": 32.5192997,
+    "osmNode": 573510767,
+    "sourceName": "بصرى",
+    "sourceType": "town"
+  }
+]

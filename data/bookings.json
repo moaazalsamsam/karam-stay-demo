@@ -1,0 +1,26 @@
+{
+  "opens": "2027-01-01",
+  "arrivalTime": "15:00",
+  "departureTime": "11:00",
+  "fees": {
+    "cleaning": 15,
+    "breakfast": 9,
+    "pickup": 35
+  },
+  "profile": {
+    "name": { "ar": "ضيف دمشق", "en": "Damascus guest" },
+    "id": "G-027"
+  },
+  "history": [
+    {
+      "id": "malki-01",
+      "ref": "D-27001",
+      "stay": "nightly",
+      "start": "2027-06-14",
+      "end": "2027-06-18",
+      "guests": 2,
+      "extras": ["pickup"],
+      "method": "cash"
+    }
+  ]
+}

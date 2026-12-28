@@ -1,0 +1,154 @@
+/* Geometry is always physical left-to-right. Labels inherit their own direction. */
+.mp-stage {position:relative;isolation:isolate;width:100%;height:100%;overflow:hidden;touch-action:none;user-select:none;cursor:grab;background:var(--map-land);color:var(--ink);container-type:size}
+.mp-stage:focus-visible {outline-offset:-3px}
+.mp-stage.moving,.mp-stage.moving * {cursor:grabbing}
+.mp-stage canvas,.mp-pins {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mp-tools,.mp-reset,.mp-pins>*,.mp-notice,.mp-preview {position:absolute;border-radius:var(--sm);box-shadow:0 2px 6px var(--shade),var(--shadow);background:var(--surface);color:var(--link)}
+.mp-pins>* {top:0;left:0;display:grid;align-content:center;justify-items:center;gap:3px;line-height:1.35;font-size:14px;font-weight:600;white-space:nowrap;transition:background var(--motion-quick),color var(--motion-quick);border:1px solid var(--line)}
+.mp-pins button {pointer-events:auto;touch-action:none}
+.mp-pins strong {font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.mp-pins small,.mp-count,.mp-tools button,.mp-reset {display:flex;align-items:center;justify-content:center;gap:6px}
+.mp-pins small {font-size:12px}
+.mp-pins button {gap:1px}
+.mp-unit {font-size:11px;line-height:1.3;font-weight:500}
+.mp-count {gap:3px}
+.mp-cost {padding-inline-start:6px;border-inline-start:1px solid var(--line)}
+.mp-coast {color:var(--quiet);font-size:13px;font-weight:400}
+.mp-offer,.mp-group {color:var(--contrast);background:var(--lead);border-color:var(--paper)}
+.mp-offer {font-size:16px;border-radius:12px}
+.mp-pins strong {display:flex;align-items:center;gap:8px}
+.mp-offer strong {font-size:15px}
+.mp-group strong,.mp-offer.compact strong {font-size:12px;gap:6px}
+.mp-offer .mp-count {font-size:12px}
+.mp-group .mp-count,.mp-offer.compact .mp-count {font-size:11px}
+.mp-offer small {font-size:13px}
+.mp-pins .mp-offer small {gap:3px}
+.mp-pins button:has(strong) small .mp-cost {border:none;padding:0}
+.mp-offer .mp-unit {font-size:inherit;font-weight:500}
+.mp-offer .icon,.mp-group .icon {color:var(--apricot)}
+.mp-pins .compact:not(.mp-pin) {font-size:12px;gap:1px}
+.mp-pins .compact small,.mp-group small {font-size:11px;gap:4px}
+.mp-pins .compact .mp-cost,.mp-group .mp-cost {padding-inline-start:4px}
+.mp-group {font-size:12px}
+.mp-pin {font-size:15px;border-radius:var(--pill);color:var(--link);font-weight:700}
+.mp-pins button:is(.active,:hover,:focus-visible) {background:var(--apricot);color:var(--pressed);border-color:var(--lead);outline:2px solid var(--lead);z-index:1}
+.mp-pins button:is(.active,:hover,:focus-visible) .icon {color:inherit}
+.mp-tools {right:8px;top:8px}
+.mp-tools button {border-radius:var(--sm)}
+.mp-tools button+button {border-top:1px solid var(--line)}
+.mp-reset {bottom:25px;right:8px;font-size:12px;font-weight:600;padding:0 11px}
+.mp-reset:hover,.mp-tools button:hover {background:var(--tint)}
+.mp-source {position:absolute;bottom:0;right:0;font:500 11px/19px var(--font-en);color:var(--quiet);background:var(--paper);padding:0 7px;border-start-start-radius:6px;pointer-events:none}
+.mp-notice {left:50%;transform:translateX(-50%);top:9px;font-size:12px;white-space:nowrap;line-height:1.5;padding:6px 12px;pointer-events:none}
+.mp-notice button {display:block;pointer-events:auto;width:100%;font-weight:600}
+.mp-preview {width:min(284px,100% - 64px);padding:7px;line-height:1.5;z-index:2}
+.mp-preview a {display:flex;align-items:center;gap:10px;font-size:12px}
+.mp-preview figure {width:39%;height:90px;position:relative;flex-shrink:0}
+.mp-preview img {width:100%;height:100%;border-radius:var(--sm)}
+.mp-preview .concept {bottom:4px;inset-inline-start:4px;font-size:9px;line-height:1.5;padding:3px 6px;white-space:normal}
+.mp-preview a div {display:grid;gap:4px}
+.mp-preview strong {font-size:14px;color:var(--ink);padding-inline-end:24px}
+.mp-preview button {position:absolute;top:0;inset-inline-end:0;display:grid;place-items:center}
+.mp-preview b {display:flex;align-items:center;gap:4px}
+.mp-mini {touch-action:auto;cursor:default}
+.ld-disclosure {font-size:14px;color:var(--quiet)}
+.ex-region select {text-overflow:ellipsis}
+.ex-results {min-width:0}
+.ex-results .sample {margin-top:0;font-size:12px;line-height:1.55}
+.ex-heading {padding-bottom:6px}
+.ex-list {overflow-anchor:none}
+.ex-card:is(:hover,:focus-visible) h3 {color:var(--link)}
+@media(max-width:767px){
+  .ex-results .sample {font-size:11px}
+  .ex-handle {min-height:62px;flex-shrink:0}
+  .ex-map {height:calc(100% - 110px)}
+  [data-sheet=peek] .ex-results {top:calc(100% - 110px)}
+  .ex-region select {max-width:48vw}
+}
+@container (max-height:300px) or (max-width:346px) {
+  .mp-source {font-size:10px}
+}
+@container (max-width:352px) {
+  .mp-offer.compact small:has([data-period=half],[data-period=monthly]) {font-size:10px;gap:2px}
+}
+@container(max-height:300px){
+  .mp-preview figure {height:71px}
+  .mp-preview a div {gap:1px}
+}
+@media(min-width:768px) and (max-height:607px){
+  body[data-page=explore] {--header:60px;overflow:hidden}
+  .explore {min-height:0}
+  .ex-toolbar {padding-block:3px}
+  .ex-heading {padding-block:8px 2px}
+  .ex-heading h1 {font-size:18px}
+  .ex-results .sample {font-size:11px;padding-bottom:6px}
+  .ex-list {flex:1}
+}
+
+/* Give the map the full remaining height on short phones. The region picker
+   and filter sit above the independently scrolling results beside it. */
+@media (max-width:767px) and (max-height:540px) {
+  body[data-page=explore] {--header:50px;--tab:46px;overflow:hidden}
+  .with-tabs[data-page=explore] .tabbar a {flex-direction:row;gap:7px}
+  .explore {display:grid;grid-template-columns:62% minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+  .ex-toolbar {grid-column:2;padding:3px 10px;gap:6px;min-width:0}
+  .ex-region {min-width:0;flex:1}
+  .ex-region select {font-size:13px;padding-inline-start:26px}
+  .ex-filter {font-size:0;padding:0 10px;gap:0}
+  .ex-filter bdi {font-size:11px;padding:1px 5px;margin-inline-start:4px}
+  .ex-split {display:contents}
+  .explore[data-sheet] .ex-map {grid-area:1 / 1 / 3 / 2;height:100%;min-height:0;transition:none}
+  .explore[data-sheet] .ex-results {position:static;grid-column:2;border-radius:0;box-shadow:none;transition:none}
+  .ex-handle {min-height:0;cursor:auto;touch-action:auto}
+  .ex-toggle,.ex-drag {display:none}
+  .ex-heading {padding:5px 10px 2px}
+  .ex-heading h1 {font-size:15px}
+  .ex-results .sample {padding:0 10px 5px;line-height:1.45}
+  .ex-list {padding:0 10px;flex:1}
+  .ex-card {grid-template-columns:36% minmax(0,1fr);gap:7px;padding-block:6px}
+  .ex-card figure {min-height:90px;height:100%;aspect-ratio:auto;border-radius:var(--sm)}
+  .ex-card .concept {white-space:normal;padding:2px 3px;inset-inline-start:3px;max-width:calc(100% - 6px);bottom:3px;line-height:1.3}
+  .ex-info {gap:1px}
+  .ex-price {margin-top:0}
+  .ex-info h3,.ex-price strong {font-size:14px;line-height:1.3}
+  .ex-price,.ex-place,.ex-facts {font-size:11px;gap:2px;line-height:1.45}
+  .ex-place .icon {display:none}
+  .filter-top,.filter-actions {padding-block:5px}
+}
+
+/* A side-by-side map needs 320px and the results need 196px. When they
+   cannot share a row, share the header with the picker and dock the list. */
+@media (width < calc(320px + 196px)) and (max-height:540px) {
+  body[data-page=explore] {--header:45px;--tab:44px}
+  [data-page=explore] .navbar {justify-content:flex-end;padding-inline:4px}
+  [data-page=explore] .wordmark,[data-page=explore] .i-globe {display:none}
+  [data-page=explore] #nav.open {max-height:calc(100dvh - var(--header) - var(--tab-space));overflow:auto}
+  [data-page=explore] .tabbar a {gap:2px;font-size:11px}
+  .explore {display:block}
+  .ex-toolbar {position:absolute;inset-block-start:0;inset-inline:0 154px;padding:0 6px;z-index:31}
+  .ex-filter {height:44px;padding:0 8px}
+  .ex-region select {max-width:none;height:44px}
+  .ex-split {display:block;height:100%}
+  .explore[data-sheet] .ex-map {height:calc(100% - 44px)}
+  .explore[data-sheet] .ex-results {position:absolute;inset:0;display:grid;grid-template-columns:1fr auto;grid-template-rows:44px minmax(0,1fr);align-items:center}
+  .explore:not([data-sheet=full]) .ex-results {top:calc(100% - 44px)}
+  .ex-results .sample {grid-area:1/1;padding:0 8px;line-height:1.3}
+  .ex-handle {grid-area:1/2}
+  .ex-heading {padding:0 6px}
+  .ex-heading h1 {display:none}
+  .ex-toggle {display:flex;padding-inline:6px}
+  .ex-list {grid-area:2/1/3/3;height:100%}
+  .explore:not([data-sheet=full]) .ex-list {visibility:hidden}
+  .explore[data-sheet=full] .ex-map {visibility:hidden}
+}
+@media (max-width:410px) and (max-height:540px) {
+  [data-page=explore] .tabbar .icon {display:none}
+}
+
+/* Three 44px targets and a credit line fit even in the shortest pane. */
+@container (height < 174px) {
+  .mp-tools {top:0;right:4px}
+  .mp-reset {right:4px;bottom:14px;width:44px;font-size:0;gap:0}
+  .mp-source {line-height:14px}
+  .mp-coast {grid-auto-flow:column;align-items:center;gap:6px}
+}

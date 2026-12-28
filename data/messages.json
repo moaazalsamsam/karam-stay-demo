@@ -1,0 +1,29 @@
+[
+  {
+    "date": "2027-06-10",
+    "time": "10:08",
+    "from": "team",
+    "text": {
+      "ar": "أهلاً بك في دمشق. سنرسل إليك رمز القفل الذكي صباح وصولك. هل تحتاج إلى مساعدة في الوصول إلى المنزل؟",
+      "en": "Welcome to Damascus. We’ll share your smart lock code on the morning of arrival. Would you like help getting to the apartment?"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "time": "10:16",
+    "from": "guest",
+    "text": {
+      "ar": "شكراً لكم. أضفت خدمة الاستقبال في المطار. أين ألتقي السائق؟",
+      "en": "Thank you. I added airport pickup to my stay. Where will I meet the driver?"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "time": "10:19",
+    "from": "team",
+    "text": {
+      "ar": "سينتظرك السائق عند مخرج صالة الوصول حاملاً لافتة برقم حجزك. نتمنى لك رحلة مريحة.",
+      "en": "The driver will meet you just outside arrivals with your booking reference on a sign. Have a pleasant flight."
+    }
+  }
+]
